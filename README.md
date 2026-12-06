@@ -17,4 +17,10 @@
 * Delete Confirmation Modal.
 * Add yup validation schema...to AddItem component
 
+# Development
+* Install dependencies: `npm install`
+* Start the development server: `npm start`
+* Create a production build: `npm run build`
+* Run tests: `npm test`
+
 
